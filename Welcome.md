@@ -1,4 +1,3 @@
-# Welcome
 ## to the KAT - ACE Airway Extension wiki!
 
 here you get a overview of all setting, variables and item class names:
