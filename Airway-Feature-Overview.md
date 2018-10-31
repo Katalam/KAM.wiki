@@ -23,7 +23,7 @@ You are now able to get two kinds of tubes and one vaccum. The tubes are a laryn
 ## New medical functions:
 
 **Overstretch head**
-* When a medic isn't avaible and someone is unconcious you need to save his airways. You do this whilst turning his head some deegress to the floor (some degrees)
+* When a medic isn't available and someone is unconscious you need to save his airways. You do this whilst turning his head some degrees to the floor (some degrees)
 
 **Turning head**
 * If someone has vomit inside you wanna let this out, just try to turn the head to the side and let it flow out
