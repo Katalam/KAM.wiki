@@ -31,4 +31,4 @@ you're now able to get two kinds of tubes and one vaccum. The tubes are a larynx
 # Features on-top
 * You are able to see the actual airway management in the medical menu
 * You have to check the airways, the patient will not tell you if he needs immediate help
-* You will die faster then you have a airway problem
+* You will die faster if you have a airway problem
