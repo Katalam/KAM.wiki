@@ -29,6 +29,6 @@ you're now able to get two kinds of tubes and one vaccum. The tubes are a larynx
 * If someone has vomit inside you wanna let this out, just try to turn the head to the side and let it flow out
 
 # Features on-top
-* You are able to see the actual airway manegement in the medical menu
+* You are able to see the actual airway management in the medical menu
 * You have to check the airways, the patient will no tell you if he needs immediate help
 * You will die faster then you have a airway problem
