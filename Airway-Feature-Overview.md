@@ -1,7 +1,7 @@
 There a several new features to the ace medical addon.
 
 3 new items are the first thing.
-you're now able to get two kinds of tubes and one vaccum. The tubes are a larynxtube, a guedeltube (lat. in sense for "oral airway") and a accuvac.
+You are now able to get two kinds of tubes and one vaccum. The tubes are a larynxtube, a guedeltube (lat. in sense for "oral airway") and a accuvac.
 
 # Some details of the items:
 
