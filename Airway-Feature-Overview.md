@@ -6,12 +6,12 @@ you're now able to get two kinds of tubes and one vaccum. The tubes are a larynx
 # Some details of the items:
 
 **Larynxtube**
-* With this you are able to manage the airways for an unconcious patient
+* With this you are able to manage the airways for an unconscious patient
 * A medic has 100 % chance to get this in
 * (German) [Wikipedia](https://de.wikipedia.org/wiki/Larynxtubus)
 
 **Guedeltube**
-* With this you are able to manage the airways for an unconcious patient
+* With this you are able to manage the airways for an unconscious patient
 * It is something for a untrained combat life saver, a small chance to not get this in
 * (German) [Wikipedia](https://de.wikipedia.org/wiki/Guedel-Tubus)
 
