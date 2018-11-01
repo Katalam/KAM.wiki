@@ -15,6 +15,6 @@ here you get a overview of all setting, variables and item class names:
 * kat_aceAirway_swollen - BOOLEAN
 
 **Items:**
-* ACE_larynx
-* ACE_guedel
-* ACE_accuvac
+* KAT_larynx
+* KAT_guedel
+* KAT_accuvac
