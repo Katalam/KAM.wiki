@@ -60,4 +60,4 @@ Airway
 
 **Misc**
 * Vomit object under
-	* EDEN: Objects-Things-Medicine-Vomit (Small)
+	* EDEN: Props-Things-Medicine-Vomit (Small)
