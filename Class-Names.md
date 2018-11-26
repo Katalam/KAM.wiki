@@ -1,13 +1,15 @@
 ## Airway
 
 **Items**
-Item | Classname
------------- | -------------
-Larynxtube | KAT_larynx
-Guedeltube | KAT_guedel
-Accuvac | KAT_accuvac
+
+| Item  | Classname |
+| ------------- | ------------- |
+| Larynxtube  | KAT_larynx  |
+| Guedeltube  | KAT_guedel  |
+| Accuvac  | KAT_accuvac  |
 
 **CBA**
+
 Setting | Data types | Classname
 ------------ | ------------- | -------------
 Enable or disable | Boolean | kat_aceAirway_enable
