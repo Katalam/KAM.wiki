@@ -18,17 +18,17 @@ Features
 - Breathing
   - N/A
 - Circulation
- - Blood Groups
- - Painkillers as autoinjector
- - Painkillers
- - Bigger AED with monitoring
+  - Blood Groups
+  - Painkillers as autoinjector
+  - Painkillers
+  - Bigger AED with monitoring
 - Disability
- - Cut of clothes
- - Allergical reactions
+  - Cut of clothes
+  - Allergical reactions
 - Exposure
- - N/A
+  - N/A
 - Misc
- - Workable IV stand
+  - Workable IV stand
 
 Known Issues
 ------------
