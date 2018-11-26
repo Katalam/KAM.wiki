@@ -17,3 +17,80 @@ Deathtimer for airway injuries | Number | kat_aceAirway_deathTimer
 Probability | Number | kat_aceAirway_probability_collapsed
 Probability | Number | kat_aceAirway_probability_occluded
 Sound if someone is puking | Boolean | kat_aceAirway_checkbox_puking_sound
+
+## Breathing
+
+**Items**
+
+| Item  | Classname |
+| ------------- | ------------- |
+| Pulsoxymeter  | KAT_Pulsoxymeter  |
+
+**CBA**
+
+Setting | Data types | Classname
+------------ | ------------- | -------------
+Enable or disable | Boolean | kat_aceBreathing_enable
+
+## Circulation
+
+**Items**
+
+| Item  | Classname |
+| ------------- | ------------- |
+| Blood IV (1000ml) BT: 0  | KAT_bloodIV_O  |
+| Blood IV (1000ml) BT: A  | KAT_bloodIV_A  |
+| Blood IV (1000ml) BT: B  | KAT_bloodIV_B  |
+| Blood IV (1000ml) BT: AB  | KAT_bloodIV_AB  |
+| Blood IV (500ml) BT: 0  | KAT_bloodIV_O_500  |
+| Blood IV (500ml) BT: A  | KAT_bloodIV_A_500  |
+| Blood IV (500ml) BT: B  | KAT_bloodIV_B_500  |
+| Blood IV (500ml) BT: AB  | KAT_bloodIV_AB_500  |
+| Blood IV (250ml) BT: 0  | KAT_bloodIV_O_250  |
+| Blood IV (250ml) BT: A  | KAT_bloodIV_A_250  |
+| Blood IV (250ml) BT: B  | KAT_bloodIV_B_250  |
+| Blood IV (250ml) BT: AB  | KAT_bloodIV_AB_250  |
+| Painkillers  | KAT_Painkillers (Attention magazine) |
+| AED X-Series  | KAT_X_AED  |
+
+**CBA**
+
+Setting | Data types | Classname
+------------ | ------------- | -------------
+Enable or disable | Boolean | kat_aceCirculation_enable
+
+## Disability
+
+**Items**
+
+N/A
+
+**CBA**
+
+Setting | Data types | Classname
+------------ | ------------- | -------------
+Enable or disable | Boolean | kat_aceDisability_enable
+
+## Disability
+
+**Items**
+
+N/A
+
+**CBA**
+
+Setting | Data types | Classname
+------------ | ------------- | -------------
+Enable or disable | Boolean | kat_aceExposure_enable
+
+## Misc
+
+**Items**
+
+N/A
+
+**CBA**
+
+Setting | Data types | Classname
+------------ | ------------- | -------------
+Enable or disable | Boolean | kat_aceMisc_enable
