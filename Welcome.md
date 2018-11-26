@@ -1,20 +1,53 @@
-## to the KAT - ACE Airway Extension wiki!
+aceAdvMedical
+====
+**Adds several new medical aspects to the ace medical addon**<br/>
+*Created by Katalam*
 
-here you get a overview of all setting, variables and item class names:
+Thanks to
+---------
++ [Kellerkompanie](http://kellerkompanie.com/)
 
-**CBA - Settings:**
-* kat_aceAirway_enable - BOOLEAN
-* kat_aceAirway_deathTimer - NUMBER
-* kat_aceAirway_probability_collapsed - NUMBER
-* kat_aceAirway_probability_occluded - NUMBER
+Features
+--------
 
-**Variables:**
-* kat_aceAirway_airway - BOOLEAN
-* kat_aceAirway_airway_item - STRING
-* kat_aceAirway_overstretch - BOOLEAN
-* kat_aceAirway_swollen - BOOLEAN
+- Airway
+  - Airwaymanagement for unconscious patients
+    - Head overstretching
+    - Intubation
+    - Aspiration
+- Breathing
+  - N/A
+- Circulation
+ - Blood Groups
+ - Painkillers as autoinjector
+ - Painkillers
+ - Bigger AED with monitoring
+- Disability
+ - Cut of clothes
+ - Allergical reactions
+- Exposure
+ - N/A
+- Misc
+ - Workable IV stand
 
-**Items:**
-* KAT_larynx
-* KAT_guedel
-* KAT_accuvac
+Known Issues
+------------
++ [Issues](https://github.com/Katalam/kat_aceAdvMedical/issues)
+
+Required
+--------
++ [CBA_A3 1.20 or later](http://www.armaholic.com/page.php?id=18767)
++ [ACE3 1.80 or later](https://ace3mod.com/)
+
+Youtube
+--------
++ [Airway](abc)
++ [Breathing](abc)
++ [Circulation](abc)
++ [Disability](abc)
++ [Exposure](abc)
++ [Misc](abc)
+
+Class Names
+--------
++ [click here](abc)
