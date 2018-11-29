@@ -24,13 +24,15 @@ Sound if someone is puking | Boolean | kat_aceAirway_checkbox_puking_sound
 
 | Item  | Classname |
 | ------------- | ------------- |
-| Pulsoxymeter  | KAT_Pulsoxymeter  |
+| Pulseoximeter  | KAT_Pulseoximeter  |
 
 **CBA**
 
 Setting | Data types | Classname
 ------------ | ------------- | -------------
 Enable or disable | Boolean | kat_aceBreathing_enable
+add & remove value for oxygen saturation before 100 sec  | Number | kat_aceBreathing_spo2_before_value
+add & remove value for oxygen saturation after 100 sec | Number | kat_aceBreathing_spo2_after_value
 
 ## Circulation
 
