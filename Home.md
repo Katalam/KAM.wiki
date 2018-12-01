@@ -19,7 +19,6 @@ Features
   - N/A
 - Circulation
   - Blood Groups
-  - Painkillers as autoinjector
   - Painkillers
   - Bigger AED with monitoring
 - Disability
