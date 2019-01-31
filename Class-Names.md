@@ -33,6 +33,7 @@ Setting | Data types | Classname
 Enable or disable | Boolean | kat_aceBreathing_enable
 add & remove value for oxygen saturation before 100 sec  | Number | kat_aceBreathing_spo2_before_value
 add & remove value for oxygen saturation after 100 sec | Number | kat_aceBreathing_spo2_after_value
+probability for a pneumothorax | Number | kat_aceBreathing_pneumothorax
 
 ## Circulation
 
@@ -60,6 +61,7 @@ add & remove value for oxygen saturation after 100 sec | Number | kat_aceBreathi
 Setting | Data types | Classname
 ------------ | ------------- | -------------
 Enable or disable | Boolean | kat_aceCirculation_enable
+Enable or disable variable heart rate<br/>(not funtional) | Boolean | kat_aceCirculation_variableHR_enable
 
 ## Disability
 
