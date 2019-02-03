@@ -13,10 +13,12 @@
 Setting | Data types | Classname
 ------------ | ------------- | -------------
 Enable or disable | Boolean | kat_aceAirway_enable
-Deathtimer for airway injuries | Number | kat_aceAirway_deathTimer
-Probability | Number | kat_aceAirway_probability_collapsed
-Probability | Number | kat_aceAirway_probability_occluded
+Deathtimer for airway injuries<br/>in seconds | Number | kat_aceAirway_deathTimer
+Probability<br/>in percent | Number | kat_aceAirway_probability_collapsed
+Probability<br/>in percent | Number | kat_aceAirway_probability_occluded
 Sound if someone is puking | Boolean | kat_aceAirway_checkbox_puking_sound
+
+
 
 ## Breathing
 
@@ -31,9 +33,9 @@ Sound if someone is puking | Boolean | kat_aceAirway_checkbox_puking_sound
 Setting | Data types | Classname
 ------------ | ------------- | -------------
 Enable or disable | Boolean | kat_aceBreathing_enable
-add & remove value for oxygen saturation before 100 sec  | Number | kat_aceBreathing_spo2_before_value
-add & remove value for oxygen saturation after 100 sec | Number | kat_aceBreathing_spo2_after_value
-probability for a pneumothorax | Number | kat_aceBreathing_pneumothorax
+add & remove value for oxygen saturation before 100 sec<br/>total number  | Number | kat_aceBreathing_spo2_before_value
+add & remove value for oxygen saturation after 100 sec<br/>total number | Number | kat_aceBreathing_spo2_after_value
+probability for a pneumothorax<br/>in percent | Number | kat_aceBreathing_pneumothorax
 
 ## Circulation
 
