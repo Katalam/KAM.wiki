@@ -17,6 +17,7 @@ Deathtimer for airway injuries<br/>in seconds | Number | kat_aceAirway_deathTime
 Probability<br/>in percent | Number | kat_aceAirway_probability_collapsed
 Probability<br/>in percent | Number | kat_aceAirway_probability_occluded
 Sound if someone is puking | Boolean | kat_aceAirway_checkbox_puking_sound
+Exit variable for things like>br/>a punching mod | String | kat_aceAirway_string_exit
 
 
 

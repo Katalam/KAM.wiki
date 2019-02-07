@@ -12,8 +12,9 @@ Circulation
 
 *AED X*
 * With this you are able to monitor the
-	* heart rate and the
-	* blood pressure
+	* heart rate, the
+	* blood pressure and The
+	* oxygen saturation
 * A medic have to be class 1
 * [Zoll - German](https://www.zoll.com/de/produkte/defibrillatoren/x-series/rettungsdienst)
 
@@ -38,7 +39,6 @@ Circulation
 **Features on-top**
 * Atropine will now push your heart rate
 * allowed selection for blood pressure are arms and legs. No bloodpressure at the torso or the head.
-* Adds a freeze battery. But it's useless
 
 **Medical backround**
 * [Wikipedia - EKG](https://en.wikipedia.org/wiki/Electrocardiography)

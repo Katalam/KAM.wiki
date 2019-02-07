@@ -2,4 +2,5 @@
 * [Airway](Airway-Feature-Overview)
 * [Breathing](Breathing-Feature-Overview)
 * [Circulation](Circulation-Feature-Overview)
-* [Class Names](Class-Names)
+* [Misc](Misc-Feature-Overview)
+* [Class-Names-&-CBA-Settings](Class-Names)

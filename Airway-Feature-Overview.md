@@ -16,7 +16,7 @@ Airway
 	* collapsing
 * A medic has 100 % chance to get this in
 	* The tube requires medic class 1
-* [Wikipedia](https://de.wikipedia.org/wiki/Larynxtubus) (German)
+* [Wikipedia](https://en.wikipedia.org/wiki/Laryngeal_tube)
 
 *Guedeltube*
 * With this you are able to manage the airways for an unconscious patient
